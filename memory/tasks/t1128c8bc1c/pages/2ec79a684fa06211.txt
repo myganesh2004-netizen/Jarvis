@@ -1,0 +1,47 @@
+## Quick Start
+Runs entirely on your hardware — cloud APIs are optional. Browse and pull local models any time with jarvis model .
+1 # One command — installs everything for your hardware 2 curl -fsSL open-jarvis.github.io/OpenJarvis/install.sh | bash
+Runs entirely on your hardware — cloud APIs are optional. Browse and pull local models any time with jarvis model .
+1 # One-time setup & local model pull 2 jarvis init 3 jarvis ask "what's on my calendar today?" 4 → answered locally on your GPU · 0 cloud calls · 1.2s
+Runs entirely on your hardware — cloud APIs are optional. Browse and pull local models any time with jarvis model .
+1 # Expose an OpenAI-compatible API 2 jarvis serve 3 → live at http://localhost:8000
+
+## Five primitives for personal AI
+
+## Intelligence
+Pick a model, or let OpenJarvis pick one for your hardware. Manages the full catalog of local models across providers.
+
+## Engine
+The inference runtime — Ollama, vLLM, SGLang, llama.cpp, and cloud APIs. Auto-detects your hardware and recommends the best fit.
+
+## Agents
+Multi-step reasoning with tool use. Eight built-in agent types, from simple chat to orchestrated workflows.
+
+## Tools & Memory
+Web search, calculator, file I/O, code interpreter, retrieval, persistent local state, and any external MCP server.
+
+## Learning
+Your AI gets better over time. Every interaction generates traces that drive automatic improvements to weights, prompts, and agent behavior.
+
+## Runs on your stack
+OpenJarvis auto-detects your hardware and recommends the best-fit engine. The same code runs entirely on your machine or routes selectively to the cloud.
+
+## See it in action
+
+## Coding Assistant ↗
+A local coding agent that reads your repo and edits files.
+
+## Morning Brief ↗
+A scheduled agent that summarizes your calendar, email, and news each morning.
+
+## Cost Savings ↗
+Replace cloud subscriptions with a local model that costs nothing per query.
+
+## Discord Companion ↗
+A persistent AI companion that lives in your Discord server and remembers every conversation.
+
+## Persistent Memory ↗
+An AI that remembers your preferences, projects, and context across every session.
+
+## Join the community
+OpenJarvis is open source and built in the open. Come say hi on Discord, star us on GitHub, or grab the desktop app and run your first local agent today.

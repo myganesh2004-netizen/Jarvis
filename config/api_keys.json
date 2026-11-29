@@ -1,0 +1,15 @@
+{
+    "os_system": "windows",
+    "local_only": false,
+    "plugins_enabled": {
+        "package_manager": true,
+        "meeting_notes": true
+    },
+    "morning_brief_enabled": true,
+    "wake_word_enabled": false,
+    "hud_style": "core",
+    "approval_policy": "TRUSTED",
+    "push_to_talk_enabled": false,
+    "input_device": "Microphone (Realtek(R) Audio)",
+    "output_device": "Realtek Digital Output (Realtek(R) Audio)"
+}

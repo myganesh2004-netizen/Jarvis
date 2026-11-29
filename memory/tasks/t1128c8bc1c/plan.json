@@ -1,0 +1,35 @@
+{
+ "goal": "Analyze the Mark-LVII-main project folder and suggest features to add.",
+ "language": "English",
+ "complete": "An analysis of the Mark-LVII-main project folder structure and content, followed by specific, actionable feature recommendations for its enhancement.",
+ "subqs": [
+  {
+   "id": 1,
+   "q": "What is the Mark-LVII-main project and what files/structure does it contain?",
+   "queries": [
+    "Mark-LVII-main project github",
+    "Mark LVII repository codebase"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 2,
+   "q": "What are common feature additions or improvements for similar Iron Man Mark LVII / JARVIS projects?",
+   "queries": [
+    "JARVIS assistant project features",
+    "Iron Man Mark LVII software features"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  }
+ ]
+}

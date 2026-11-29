@@ -1,0 +1,36 @@
+# Mark LVIII Upgrade Checklist
+
+- [x] Advanced analysis written first: `docs/ANALYSIS.md`
+- [x] Config schema, migration and corrupt-file backup
+- [x] OS keyring and Fernet fallback secret storage
+- [x] Secret migration out of legacy JSON
+- [x] Structured rotating logs and session ID
+- [x] Append-only audit JSONL foundation
+- [x] Approval tiers and policy module
+- [x] Folder allow-list and system deny layer
+- [x] Untrusted-origin tier increase
+- [x] Kill switch module
+- [x] Dry-run support in applicable plugins
+- [x] 30 requested plugin files scaffolded
+- [x] 14 Markdown modes
+- [x] Six additional agents
+- [x] SQLite memory, knowledge and transcript stores
+- [x] Event bus and planner/verifier
+- [x] Smart model router and model config
+- [x] Doctor report module
+- [x] Plugin discovery and metadata metadata
+- [x] Pytest suite
+- [x] Windows/macOS/Linux GitHub Actions CI
+- [x] Security/setup/plugin/mode documentation
+- [x] Desktop Setup drawer includes Mark LVIII Agent Setup
+- [x] Phone dashboard includes authenticated Agent Setup overlay
+- [x] Playwright loaded and inspected the dashboard login page
+- [x] Python caches and transient pytest artifacts cleaned
+- [x] README Mark LVIII title and upgrade summary
+- [x] `requirements.lock`
+- [x] Prompt injection wrapper remains in outcome contract
+- [ ] Live graphical first-run wizard: BLOCKED as UI work requires visual integration
+- [ ] Hardware recorder, Bluetooth and printer execution: BLOCKED by OS/hardware APIs
+- [ ] Silero download and full barge-in: BLOCKED until optional model is installed
+- [ ] Email Gmail/Calendar OAuth plugins: BLOCKED because existing project has no Gmail/Calendar implementation
+- [ ] HTTPS certificate dashboard end-to-end phone test: BLOCKED in this headless validation environment
